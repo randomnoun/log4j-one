@@ -1,0 +1,6 @@
+# GitLab CI for log4j-one
+
+include:
+  - project: 'randomnoun/randomnoun-gitlab-ci-template'
+    ref: main
+    file: '/java/.gitlab-ci-template.yml'
